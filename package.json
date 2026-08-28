@@ -1,0 +1,34 @@
+{
+	"name": "pi-token-stats",
+	"version": "1.0.0",
+	"description": "Detailed LLM performance metrics (TTFT, real-time token/s, output tokens, cost, context) in the pi coding agent footer.",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi",
+		"coding-agent",
+		"llm-metrics",
+		"ttft",
+		"tokens-per-second"
+	],
+	"license": "MIT",
+	"author": "kurashizu <kurashizu@users.noreply.github.com>",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/kurashizu/pi-token-stats.git"
+	},
+	"bugs": {
+		"url": "https://github.com/kurashizu/pi-token-stats/issues"
+	},
+	"homepage": "https://github.com/kurashizu/pi-token-stats#readme",
+	"engines": {
+		"node": ">=20"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"@earendil-works/pi-tui": "*"
+	},
+	"pi": {
+		"extensions": ["./extensions"]
+	}
+}

@@ -1,0 +1,13 @@
+# Build artifacts
+*.tgz
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# npm
+node_modules/
+package-lock.json
